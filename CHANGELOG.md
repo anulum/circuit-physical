@@ -20,6 +20,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Physical", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves mypy to 2.4.1, pre-commit to 4.7.0, pytest to 9.2.0, reuse to 6.3.0 and types-markdown to 3.11.3.20261108 and adds ast-serialize 0.13.1; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves types-markdown to 3.11.4.20261128. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves filelock to 4.3.0. The move to filelock 4.3.0 fixes the open security advisories Dependabot reports for it (five medium and 25 low). The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
