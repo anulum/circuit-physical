@@ -20,6 +20,7 @@ CIRCUIT-PHYSICAL — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-physical)](https://api.reuse.software/info/github.com/anulum/circuit-physical)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17589/badge)](https://www.bestpractices.dev/projects/17589)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985167.svg)](https://doi.org/10.5281/zenodo.24985167)
 
 Circuit Physical is being built to run deterministic physical implementation from synthesised netlists to tapeout-ready `GDSII` or `OASIS` layouts — enforcing post-dummy-fill parasitic extraction and static timing, dual-tool design-rule checking, layout-versus-schematic equivalence, electrostatic-discharge and latch-up tie-offs, backside-substrate binding, failure-analysis fiducials and multi-project-wafer shuttle harness integration — completely without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed place-and-route runner, static-timing engine, dual-DRC/LVS checker, shuttle harness builder or qualified record schema.
 
@@ -87,7 +88,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
