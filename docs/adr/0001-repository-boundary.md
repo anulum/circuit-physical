@@ -17,6 +17,7 @@ Shuttle and ASIC tapeouts routinely fail from unbuffered macro hold paths, coupl
 ## Decision
 
 **What Circuit Physical owns:**
+
 - physical operation;
 - physical result;
 - shuttle top harness specification;
@@ -40,6 +41,7 @@ Shuttle and ASIC tapeouts routinely fail from unbuffered macro hold paths, coupl
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Physical owns RTL-to-GDSII operations, post-fill sign-off results and shuttle harness specifications;
 - all copyleft physical-verification tools execute in separate processes;
 - package die-attach and multi-die stack co-design stay separated in Circuit Assembly.

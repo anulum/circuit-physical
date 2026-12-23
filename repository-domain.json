@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-PHYSICAL",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "653576add9288d0d0d83c5cbabb86995e6e10b39b7b8b4c670ee43ac8ae2099c",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "2397d5a30cc496af166c83681dffa2d3d11e8f6217b7d4aec52da01273d771da",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

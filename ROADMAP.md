@@ -13,6 +13,7 @@ CIRCUIT-PHYSICAL — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -28,12 +29,14 @@ CIRCUIT-PHYSICAL — repository foundation
 4. **Migration of generic ASIC physical-flow modules** from SC-NeuroCore under split gates.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - dual person-in-role foundry DRC waivers;
 - admitting proprietary foundry sign-off decks;
 - public activation and release.

@@ -31,6 +31,7 @@ Circuit Physical is part of the **SC Neuromorphic Computing Systems** group (SC-
 </p>
 
 **What does not exist yet:**
+
 - a floorplanning, place-and-route, parasitic-extraction, timing or DRC/LVS runner;
 - a registered runtime record schema;
 - any migrated ASIC-flow module or tapeout layout.
@@ -60,6 +61,7 @@ Circuit Physical is part of the **SC Neuromorphic Computing Systems** group (SC-
 **Capability registration and handoffs:** Registers the physical tool-profile manifest with Circuit Core, delivers layout and shuttle packages to Circuit Assembly, Circuit Manufacturing and Circuit Acceptance, and receives the generic ASIC flow split from SC-NeuroCore.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every physical implementation and sign-off step works deterministically without machine learning.
 - Pre-dummy-fill timing or DRC never qualifies tapeout: parasitic extraction and static timing must run after metal dummy-fill insertion (respecting analogue/RF/photonic exclusion zones).
 - Foundry design-rule waivers never pass silently: every waiver requires an explicit dual person-in-role approval record.
@@ -68,6 +70,7 @@ Circuit Physical is part of the **SC Neuromorphic Computing Systems** group (SC-
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -88,6 +91,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -121,6 +125,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

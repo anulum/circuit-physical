@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - gate-level netlists, timing constraints and scan manifests;
 - macro `LEF`/`GDSII`/`OASIS` views and shuttle frames;
 - foundry rule decks and waiver requests.
 
 They grant no authority to:
+
 - accept pre-fill timing or single-tool DRC as tapeout sign-off;
 - grant a foundry DRC waiver without dual person-in-role approval;
 - link copyleft EDA libraries in-process or export confidential foundry layouts;
